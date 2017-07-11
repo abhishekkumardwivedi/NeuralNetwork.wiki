@@ -20,5 +20,7 @@ noise and other obstacles can be successfully eliminated in
 detecting complex forms, e.g. QRS complexes and the three
 common heart problems.
 
+**arrhythmias algorithm**
+
 References:
 http://www.ijcai-boom.org/uploads/5/1/6/8/51680821/deep_learning_for_diagnosing_heart_problems_from_ecg_signals.pdf
